@@ -14,3 +14,5 @@ Hi, I'm Luca! Currently I am  a Systems Analisys and Development student at Unin
     <td> [![My Skills](https://skillicons.dev/icons?i=linux,arch,java)](https://skillicons.dev) </td>  
   </tr>
 </table>
+
+ [![My Skills](https://skillicons.dev/icons?i=py)](https://skillicons.dev) 
