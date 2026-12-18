@@ -11,5 +11,10 @@
 |[![My Skills](https://skillicons.dev/icons?i=py)](https://skillicons.dev) |[![My Skills](https://skillicons.dev/icons?i=vscode)](https://skillicons.dev) |[![My Skills](https://skillicons.dev/icons?i=java,linux,arch)](https://skillicons.dev) |
 
 <table>
-  <tr><img src="https://skillicons.dev/icons?i=git,kubernetes,docker,c,vim" /></tr>
+  <th>Skills</th>
+  <th>Tools</th>
+  <th>Learning</th>
+  <tr><img src="https://skillicons.dev/icons?i=git" /></tr>
+  <tr><img src="https://skillicons.dev/icons?i=git" /></tr>
+  <tr><img src="https://skillicons.dev/icons?i=git" /></tr>
 </table>
