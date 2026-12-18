@@ -9,18 +9,19 @@ Hi, I'm Luca!
 I'm currently a Systems Analysis and Development student at UNINTER and a sergeant in the Brazilian Air Force (FAB).
 
 I'm exploring the software development field, with particular interests in Full-Stack Development, Computer Architecture, and Systems Programming.
-
-<table align="center">
-  <th>Skills</th>
-  <th>Tools</th>
-  <th>Learning</th>
-  <tr>
-    <td><img src="https://skillicons.dev/icons?i=py" /></td>
-    <td><img src="https://skillicons.dev/icons?i=vscode" /></td>
-    <td><img src="https://skillicons.dev/icons?i=java,linux,arch" /></td>
-  </tr>
-</table>
-
+<div align="center">
+  <table align="center">
+    <th>Skills</th>
+    <th>Tools</th>
+    <th>Learning</th>
+    <tr>
+      <td><img src="https://skillicons.dev/icons?i=py" /></td>
+      <td><img src="https://skillicons.dev/icons?i=vscode" /></td>
+      <td><img src="https://skillicons.dev/icons?i=java,linux,arch" /></td>
+    </tr>
+  </table>
+  <img src="https://ghstats.dev/api/langs?username=lulca-a&theme=ayu&layout=grid" alt="Top Languages" />
+</div>
 <h3>Currently working on</h3>
 
 <ul>
