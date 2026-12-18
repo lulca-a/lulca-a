@@ -15,4 +15,5 @@ Hi, I'm Luca! Currently I am  a Systems Analisys and Development student at Unin
   </tr>
 </table>
 
+## Style
 [![My Skills](https://skillicons.dev/icons?i=py)](https://skillicons.dev) 
