@@ -4,6 +4,8 @@
   </a>
 </p>
 
+---
+
 <p>Hi, I'm Luca! Currently I am  a Systems Analisys and Development student at Uninter and a Air Force sergeant. I'm Still trying to find my way into tech, although i'm very inclined towards Full-Stack Development and Computer Architecture.</p>
 
 <table align="center">
@@ -19,13 +21,12 @@
 
 <h2>Currently working on</h2>
 
-<li>
-  <ul> <a href="https://github.com/lulca-a/atalaia_LIVE">Atalaia_Live</a>: Meteorologic Radar Monitor from 
-    <a href="https://redemet.decea.mil.br/">REDEMET</a> API's public information runing on GitHub Actions and displaying on Github Pages</ul>
-  <ul> <a href="https://github.com/lulca-a/Terminal-Crawler">Terminal_Crawler</a>: A CLI Dungeon Crawler Autochess RPG and also my JAVA learning project</ul>
+<ul>
+  <li> <a href="https://github.com/lulca-a/atalaia_LIVE">Atalaia_Live</a>: Meteorologic Radar Monitor from 
+    <a href="https://redemet.decea.mil.br/">REDEMET</a> API's public information runing on GitHub Actions and displaying on Github Pages</li>
+  <li> <a href="https://github.com/lulca-a/Terminal-Crawler">Terminal_Crawler</a>: A CLI Dungeon Crawler Autochess RPG and also my JAVA learning project</li>
+</ul>
 
-</li>
 
----
 
 > **Disclaimer:** This is a personal GitHub profile. The views and opinions expressed here are my own and do not represent the official position of the Brazilian Air Force (FAB). All projects and materials published in my repositories are developed in a personal capacity and rely exclusively on publicly available information. They do not contain private, classified, confidential, or internal Brazilian Air Force information.
