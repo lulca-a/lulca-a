@@ -24,10 +24,11 @@ I'm exploring the software development field, with particular interests in Full-
 <h3>Currently working on</h3>
 
 <ul>
-  <li> <a href="https://github.com/lulca-a/atalaia_LIVE">Atalaia_Live</a>: Meteorological radar monitoring system using public data from the REDEMET API, automated with GitHub Actions and displayed through GitHub Pages.</li>
-  <li> <a href="https://github.com/lulca-a/Terminal-Crawler">Terminal_Crawler</a>: A terminal-based dungeon crawler RPG with auto-battler mechanics, developed as a Java learning project.</li>
+  <li> <a style="colour:#F7CC00FF" href="https://github.com/lulca-a/atalaia_LIVE" >Atalaia_Live</a>: Meteorological radar monitoring system using public data from the REDEMET API, automated with GitHub Actions and displayed through GitHub Pages.</li>
+  <li> <a style="colour:#F7CC00FF" href="https://github.com/lulca-a/Terminal-Crawler">Terminal_Crawler</a>: A terminal-based dungeon crawler RPG with auto-battler mechanics, developed as a Java learning project.</li>
 </ul>
 
 ---
-
+<span style="color:#B8AB03DF">
 > **Disclaimer:** This is a personal GitHub profile. The views and opinions expressed here are my own and do not represent the official position of the Brazilian Air Force (FAB). All projects and materials published in my repositories are developed in a personal capacity and rely exclusively on publicly available information. They do not contain private, classified, confidential, or internal Brazilian Air Force information.
+</span>
