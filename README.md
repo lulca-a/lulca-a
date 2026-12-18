@@ -20,7 +20,7 @@ I'm exploring the software development field, with particular interests in Full-
       <td><img src="https://skillicons.dev/icons?i=java,linux,arch" /></td>
     </tr>
   </table>
-  <img src="https://ghstats.dev/api/langs?username=lulca-a&theme=ayu&layout=grid" alt="Top Languages" />
+  <a><img src="https://ghstats.dev/api/langs?username=lulca-a&theme=ayu&layout=grid" alt="Top Languages" /></a>
 </div>
 <h3>Currently working on</h3>
 
