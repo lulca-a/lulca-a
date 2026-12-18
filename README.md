@@ -21,7 +21,7 @@ I'm exploring the software development field, with particular interests in Full-
     </tr>
   </table>
 
-![Top Languages](https://ghstats.dev/api/langs?username=lulca-a&theme=ayu&max_langs=4)
+[![Top Languages](https://ghstats.dev/api/langs?username=lulca-a&theme=ayu&max_langs=4)]
   
 <h3>Currently working on</h3>
 
