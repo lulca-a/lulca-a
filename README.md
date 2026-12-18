@@ -18,19 +18,15 @@ Here are some ideas to get you started:
 
 Hi, I'm Luca! Currently I am  a Systems Analisys and Development student at Uninter while in the army. I'm Still trying to find my way into tech, although i'm very inclined towards Full-Stack Development and Computer Architecture
 
----
+
 
 ## <p aling="center">Skills</p>
 
 [![My Skills](https://skillicons.dev/icons?i=py)](https://skillicons.dev)
 
----
-
 ## <p aling="center">Tools</p>
 
 [![My Skills](https://skillicons.dev/icons?i=vscode)](https://skillicons.dev)
-
----
 
 ## <p aling="cemter">Learnig</p>
 
