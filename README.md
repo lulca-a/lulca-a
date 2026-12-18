@@ -4,15 +4,16 @@ Hi, I'm Luca! Currently I am  a Systems Analisys and Development student at Unin
 
 <table>
   <tr>
-    Skills
+    ## Skills
+    [![My Skills](https://skillicons.dev/icons?i=py)](https://skillicons.dev)    
   </tr>
   <tr>
-    Tools
+    ## Tools
   </tr>
 </table>
 
 ## skills
-[![My Skills](https://skillicons.dev/icons?i=py)](https://skillicons.dev)
+
 
 ---
 
