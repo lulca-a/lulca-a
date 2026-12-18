@@ -20,8 +20,6 @@ I'm exploring the software development field, with particular interests in Full-
       <td><img src="https://skillicons.dev/icons?i=java,linux,arch" /></td>
     </tr>
   </table>
-
-[![Top Languages](https://ghstats.dev/api/langs?username=lulca-a&theme=ayu&max_langs=4)]
   
 <h3>Currently working on</h3>
 
