@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://git.io/typing-svg">  
-    <img src="(https://readme-typing-svg.demolab.com?font=Inconsolata&duration=2500&pause=000&color=F7D400&center=true&vCenter=true&random=true&width=435&lines=Luca;%D0%9B%D1%83%D0%BA%D0%B0;%E3%83%AB%E3%82%AB;%E7%9B%A7%E5%8D%A1" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Inconsolata&duration=2500&pause=000&color=F7D400&center=true&vCenter=true&random=true&width=435&lines=Luca;%D0%9B%D1%83%D0%BA%D0%B0;%E3%83%AB%E3%82%AB;%E7%9B%A7%E5%8D%A1" alt="Typing SVG" />
   </a>
 </p>
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&width=435&lines=The+five+boxing+wizards+jump+quickly)](https://git.io/typing-svg)
