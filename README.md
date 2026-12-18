@@ -15,7 +15,7 @@ I'm exploring the software development field, with particular interests in Full-
     <th>Tools</th>
     <th>Learning</th>
     <tr>
-      <td><img src="https://skillicons.dev/icons?i=py" /></td>
+      <td><img src="https://skillicons.dev/icons?i=py,md" /></td>
       <td><img src="https://skillicons.dev/icons?i=vscode" /></td>
       <td><img src="https://skillicons.dev/icons?i=java,linux,arch" /></td>
     </tr>
