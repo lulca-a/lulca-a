@@ -14,7 +14,10 @@
   <th>Skills</th>
   <th>Tools</th>
   <th>Learning</th>
-  <tr><img src="https://skillicons.dev/icons?i=git" /></tr>
-  <tr><img src="https://skillicons.dev/icons?i=git" /></tr>
-  <tr><img src="https://skillicons.dev/icons?i=git" /></tr>
+  <tr>
+    <td><img src="https://skillicons.dev/icons?i=git" /></td>
+    <td><img src="https://skillicons.dev/icons?i=git" /></td>
+    <td><img src="https://skillicons.dev/icons?i=git" /></td>
+  </tr>
+
 </table>
