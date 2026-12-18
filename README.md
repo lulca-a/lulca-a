@@ -4,9 +4,11 @@
   </a>
 </p>
 
+Hi, I'm Luca!
 
+I'm currently a Systems Analysis and Development student at UNINTER and a sergeant in the Brazilian Air Force (FAB).
 
-<p>Hi, I'm Luca! Currently I am  a Systems Analisys and Development student at Uninter and a Air Force sergeant. I'm Still trying to find my way into tech, although i'm very inclined towards Full-Stack Development and Computer Architecture.</p>
+I'm exploring the software development field, with particular interests in Full-Stack Development, Computer Architecture, and Systems Programming.
 
 <table align="center">
   <th>Skills</th>
@@ -22,9 +24,8 @@
 <h3>Currently working on</h3>
 
 <ul>
-  <li> <a href="https://github.com/lulca-a/atalaia_LIVE">Atalaia_Live</a>: Meteorologic Radar Monitor from 
-    <a href="https://redemet.decea.mil.br/">REDEMET</a> API's public information runing on GitHub Actions and displaying on Github Pages</li>
-  <li> <a href="https://github.com/lulca-a/Terminal-Crawler">Terminal_Crawler</a>: A CLI Dungeon Crawler Autochess RPG and also my JAVA learning project</li>
+  <li> <a href="https://github.com/lulca-a/atalaia_LIVE">Atalaia_Live</a>: Meteorological radar monitoring system using public data from the REDEMET API, automated with GitHub Actions and displayed through GitHub Pages.</li>
+  <li> <a href="https://github.com/lulca-a/Terminal-Crawler">Terminal_Crawler</a>: A terminal-based dungeon crawler RPG with auto-battler mechanics, developed as a Java learning project.</li>
 </ul>
 
 ---
