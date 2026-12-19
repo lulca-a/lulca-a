@@ -24,7 +24,7 @@ I'm exploring the software development field, with particular interests in Full-
 <h3>Currently working on</h3>
 
 <ul>
-  <li> <a style="color:#F7CC00FF;" href="https://github.com/lulca-a/atalaia_LIVE" >Atalaia_Live</a>: Meteorological radar monitoring system using public data from the REDEMET API, automated with GitHub Actions and displayed through GitHub Pages.</li>
+  <li> <a style="color:#F7CC00FF;" href="https://github.com/lulca-a/atalaia" >Atalaia</a>: Meteorological radar monitoring system using public data from the REDEMET API, automated with GitHub Actions and displayed through GitHub Pages.</li>
   <li> <a style="color:#F7CC00FF;" href="https://github.com/lulca-a/Terminal-Crawler">Terminal_Crawler</a>: A terminal-based dungeon crawler RPG with auto-battler mechanics, developed as a Java learning project.</li>
 </ul>
 
