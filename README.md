@@ -29,6 +29,6 @@ I'm exploring the software development field, with particular interests in Full-
 </ul>
 
 ---
-<span style="color:#B8AB03DF;">
+
 > **Disclaimer:** This is a personal GitHub profile. The views and opinions expressed here are my own and do not represent the official position of the Brazilian Air Force (FAB). All projects and materials published in my repositories are developed in a personal capacity and rely exclusively on publicly available information. They do not contain private, classified, confidential, or internal Brazilian Air Force information.
-</span>
+
